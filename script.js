@@ -18,6 +18,13 @@ let termoBusca = '';
 const normalizar = (texto) => String(texto ?? '')
   .normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
 
+const urlImagem = (src) => {
+  const caminho = String(src ?? '').trim();
+  return caminho.startsWith('imagens/')
+    ? `https://raw.githubusercontent.com/girassoisparaoceu/girassoisparaoceu/main/${caminho}`
+    : caminho;
+};
+
 const escapar = (texto) => String(texto ?? '').replace(/[&<>"']/g, (c) => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
 }[c]));
@@ -119,8 +126,8 @@ function filtrarERenderizar() {
     const article = document.createElement('article');
     article.className = 'product-card';
     article.innerHTML = `
-      <img src="${escapar(produto.imagem)}" alt="${escapar(produto.nome)}" class="product-image" loading="lazy"
-           onerror="this.onerror=null;this.src='imagens/logo-girassois.png'">
+      <img src="${escapar(urlImagem(produto.imagem))}" alt="${escapar(produto.nome)}" class="product-image" loading="lazy"
+           onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/girassoisparaoceu/girassoisparaoceu/main/imagens/logo-girassois.png'">
       <div class="product-info">
         <span class="product-category">${escapar(produto.categoria)}</span>
         <h3 class="product-title">${escapar(produto.nome)}</h3>
