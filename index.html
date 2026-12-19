@@ -4,6 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Achadinhos do Girassóis para o Céu — produtos que florescem com propósito.">
+  <meta name="theme-color" content="#5d644f">
+  <meta property="og:title" content="Girassóis para o Céu | Achadinhos">
+  <meta property="og:description" content="Produtos selecionados com fé e propósito. Comprando pelo nosso link, você não paga nada a mais.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="imagens/logo-girassois.png">
   <title>Girassóis para o Céu | Achadinhos</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -44,6 +49,15 @@
         <a class="hero-button" href="#achadinhos">
           Explorar achadinhos <span>↓</span>
         </a>
+        <div class="verse-card" aria-live="polite">
+          <span>🌻 versículo para hoje</span>
+          <blockquote id="dailyVerse"></blockquote>
+          <small id="dailyVerseRef"></small>
+          <div class="verse-actions">
+            <button id="shareVerse" type="button">Compartilhar no WhatsApp</button>
+            <button id="copyVerse" type="button">Copiar</button>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -68,7 +82,7 @@
       <div class="catalog-tools">
         <label class="search-box">
           <span aria-hidden="true">⌕</span>
-          <input id="searchInput" type="search" placeholder="O que você está procurando?" autocomplete="off">
+          <input id="searchInput" type="search" placeholder="Buscar Bíblia, terço, presente..." autocomplete="off">
           <button id="clearSearch" type="button" aria-label="Limpar busca">×</button>
         </label>
         <div class="category-list" id="categoryList" aria-label="Categorias"></div>
