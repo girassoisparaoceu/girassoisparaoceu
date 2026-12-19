@@ -37,7 +37,30 @@ const versiculos = [
   ['Tudo posso naquele que me fortalece.', 'Filipenses 4:13'],
   ['O Senhor é o meu pastor; nada me faltará.', 'Salmos 23:1'],
   ['Alegrai-vos na esperança, sede pacientes na tribulação, perseverai na oração.', 'Romanos 12:12'],
-  ['Porque sou eu que conheço os planos que tenho para vocês, planos de fazê-los prosperar e não de lhes causar dano.', 'Jeremias 29:11']
+  ['Porque sou eu que conheço os planos que tenho para vocês, planos de fazê-los prosperar e não de lhes causar dano.', 'Jeremias 29:11'],
+  ['Aquietai-vos e sabei que eu sou Deus.', 'Salmos 46:10'],
+  ['O amor é paciente, o amor é bondoso. Tudo sofre, tudo crê, tudo espera, tudo suporta.', '1 Coríntios 13:4,7'],
+  ['Não andeis ansiosos por coisa alguma; em tudo, porém, sejam conhecidas as vossas petições diante de Deus.', 'Filipenses 4:6'],
+  ['E a paz de Deus, que excede todo o entendimento, guardará os vossos corações.', 'Filipenses 4:7'],
+  ['Lança o teu cuidado sobre o Senhor, e ele te susterá.', 'Salmos 55:22'],
+  ['Este é o dia que o Senhor fez; regozijemo-nos e alegremo-nos nele.', 'Salmos 118:24'],
+  ['Grandes coisas fez o Senhor por nós, e por isso estamos alegres.', 'Salmos 126:3'],
+  ['O coração alegre aformoseia o rosto.', 'Provérbios 15:13'],
+  ['Confia no Senhor de todo o teu coração e não te apoies no teu próprio entendimento.', 'Provérbios 3:5'],
+  ['Espera no Senhor, anima-te, e ele fortalecerá o teu coração.', 'Salmos 27:14'],
+  ['Deixo-vos a paz, a minha paz vos dou; não se turbe o vosso coração, nem se atemorize.', 'João 14:27'],
+  ['Eu sou a luz do mundo; quem me segue não andará em trevas.', 'João 8:12'],
+  ['Buscai primeiro o Reino de Deus e a sua justiça, e todas estas coisas vos serão acrescentadas.', 'Mateus 6:33'],
+  ['Vinde a mim, todos os que estais cansados e oprimidos, e eu vos aliviarei.', 'Mateus 11:28'],
+  ['O Senhor te abençoe e te guarde; o Senhor faça resplandecer o seu rosto sobre ti.', 'Números 6:24-25'],
+  ['Não temas, porque eu sou contigo; não te assombres, porque eu sou o teu Deus.', 'Isaías 41:10'],
+  ['Os que esperam no Senhor renovarão as suas forças; subirão com asas como águias.', 'Isaías 40:31'],
+  ['Ainda que eu andasse pelo vale da sombra da morte, não temeria mal algum, porque tu estás comigo.', 'Salmos 23:4'],
+  ['A tua palavra é lâmpada para os meus pés e luz para o meu caminho.', 'Salmos 119:105'],
+  ['Sede fortes e corajosos; não temais, porque o Senhor vosso Deus é quem vai convosco.', 'Deuteronômio 31:6'],
+  ['Eis que estou convosco todos os dias, até à consumação dos séculos.', 'Mateus 28:20'],
+  ['A graça do Senhor Jesus Cristo, e o amor de Deus, e a comunhão do Espírito Santo sejam com todos vós.', '2 Coríntios 13:14'],
+  ['Bendito seja o Deus que nos consola em toda a nossa tribulação.', '2 Coríntios 1:3-4']
 ];
 const hoje = new Date();
 const indiceVersiculo = Math.floor(Date.UTC(hoje.getFullYear(), hoje.getMonth(), hoje.getDate()) / 86400000) % versiculos.length;
